@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import FileUpload from '../components/FileUpload';
 import SearchForm from '../components/SearchForm';
 import EventResults from '../components/EventResults';

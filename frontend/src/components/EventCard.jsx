@@ -1,5 +1,3 @@
-import React from 'react';
-
 const EventCard = ({ event }) => {
   const formatTimestamp = (timestamp) => {
     return new Date(timestamp * 1000).toLocaleString();

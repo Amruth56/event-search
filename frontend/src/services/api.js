@@ -11,7 +11,6 @@ const api = axios.create({
 
 export const searchEvents = async (searchParams) => {
   try {
-      // Use GET with query params so multiple fields can be passed as querystring
       const response = await api.get('/search/', { params: searchParams });
     return response.data;
   } catch (error) {

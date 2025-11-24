@@ -5,7 +5,7 @@ const SearchForm = ({ onSearch, loading }) => {
   const [fields, setFields] = useState([]);
   const [activeField, setActiveField] = useState('srcaddr');
   const [activeValue, setActiveValue] = useState('');
-  const [filters, setFilters] = useState([]); // array of { field, value }
+  const [filters, setFilters] = useState([]);
   const [startTime, setStartTime] = useState('');
   const [endTime, setEndTime] = useState('');
   const [fieldError, setFieldError] = useState('');
