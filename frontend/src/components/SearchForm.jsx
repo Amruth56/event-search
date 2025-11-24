@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { getSearchFields } from '../services/api';
 
 const SearchForm = ({ onSearch, loading }) => {
@@ -44,7 +44,6 @@ const SearchForm = ({ onSearch, loading }) => {
 
     const params = {};
     filters.forEach((f) => {
-      // For multiple filters on same field we overwrite; this UI keeps one entry per field typically
       params[f.field] = f.value;
     });
 

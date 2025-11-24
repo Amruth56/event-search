@@ -1,5 +1,3 @@
-import React from 'react';
-
 const EventResults = ({ results, searchTime, loading, error, onPreviousPage, onNextPage, currentPage, totalPages }) => {
   if (loading) {
     return (
@@ -88,7 +86,6 @@ const EventResults = ({ results, searchTime, loading, error, onPreviousPage, onN
         ))}
       </div>
 
-      {/* Pagination */}
       {totalPages > 1 && (
         <div className="flex justify-between items-center mt-8 pt-6 border-t">
           <button

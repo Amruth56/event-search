@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { uploadFiles, getStats } from '../services/api';
 
 const FileUpload = ({ onUploadSuccess }) => {
@@ -35,10 +35,8 @@ const FileUpload = ({ onUploadSuccess }) => {
         setUploadMessage(`✓ Successfully uploaded ${files.length} file(s) with ${result.total_events_loaded} total events`);
         setFiles([]);
         
-        // Reset file input
         e.target.reset();
 
-        // Fetch stats
         const statsData = await getStats();
         setStats(statsData.data);
 

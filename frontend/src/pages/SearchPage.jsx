@@ -68,7 +68,6 @@ const SearchPage = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100">
-      {/* Header */}
       <div className="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-12 shadow-lg">
         <div className="max-w-7xl mx-auto px-4">
           <h1 className="text-4xl font-bold mb-2">Event Search System</h1>
@@ -76,15 +75,12 @@ const SearchPage = () => {
         </div>
       </div>
 
-      {/* Main Content */}
+
       <div className="max-w-7xl mx-auto px-4 py-12">
-        {/* File Upload Section */}
         <FileUpload onUploadSuccess={() => {}} />
 
-        {/* Search Section */}
         <SearchForm onSearch={handleSearch} loading={loading} />
 
-        {/* Results Section */}
         {results.length > 0 || error || (totalCount > 0 && !loading) ? (
           <div>
             <EventResults
@@ -101,7 +97,6 @@ const SearchPage = () => {
         ) : null}
       </div>
 
-      {/* Footer */}
       <div className="bg-gray-800 text-gray-300 text-center py-6 mt-12">
         <p className="text-sm">© 2025 Event Search System | Built with Django & React</p>
       </div>
